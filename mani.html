@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARHAUS Interior Design Consulting | Transforming Spaces into Experiences</title>
+    <meta name="description" content="ARHAUS Interior Design Consulting offers elegant, functional, and timeless design solutions tailored to your lifestyle and business needs. Book a consultation today.">
+    
+    <!-- Google Fonts: Montserrat (for clean modern headers/UI) & Playfair Display (for elegant serif subtitles) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for Rating Stars & Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-gold: #b69258;
+            --primary-gold-hover: #9e7b45;
+            --bg-cream: #f4f0eb;
+            --bg-light-cream: #f7f4f0;
+            --bg-white: #ffffff;
+            --dark-charcoal: #1e1e1e;
+            --footer-dark: #141414;
+            --color-dark: #222222;
+            --color-muted: #6e6b64;
+            --border-beige: #e5dfd5;
+            --accent-beige: #ebdcc6; /* Ribbon background */
+            --font-primary: 'Montserrat', sans-serif;
+            --font-serif: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+            --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--color-dark);
+            background-color: var(--bg-white);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Top Brand Bar & Navigation */
+        .brand-header {
+            background-color: var(--bg-white);
+            border-bottom: 1px solid var(--border-beige);
+            padding: 1rem 0;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--color-dark);
+            transition: var(--transition-smooth);
+        }
+
+        .logo-container:hover {
+            color: var(--primary-gold);
+        }
+
+        .logo-title {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            font-size: 1.5rem;
+            letter-spacing: 0.1em;
+            line-height: 1;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .logo-subtitle {
+            font-family: var(--font-primary);
+            font-size: 0.6rem;
+            letter-spacing: 0.05em;
+            color: var(--color-muted);
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .center-branding {
+            text-align: center;
+        }
+
+        .center-branding h2 {
+            font-family: var(--font-serif);
+            font-weight: 500;
+            font-size: 1.25rem;
+            margin-bottom: 0.2rem;
+            color: var(--color-dark);
+        }
+
+        .center-branding p {
+            font-family: var(--font-primary);
+            font-size: 0.6rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            color: var(--primary-gold);
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        /* Buttons Styling */
+        .btn-filled-gold {
+            background-color: var(--primary-gold);
+            color: var(--bg-white) !important;
+            font-family: var(--font-primary);
+            font-weight: 600;
+            font-size: 0.75rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            transition: var(--transition-smooth);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-filled-gold:hover {
+            background-color: var(--primary-gold-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(182, 146, 88, 0.25);
+        }
+
+        .btn-outline-dark {
+            background: transparent;
+            color: var(--color-dark) !important;
+            font-family: var(--font-primary);
+            font-weight: 600;
+            font-size: 0.75rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            border: 1px solid var(--color-dark);
+            padding: 0.72rem 1.5rem;
+            border-radius: 4px;
+            transition: var(--transition-smooth);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-outline-dark:hover {
+            background-color: var(--color-dark);
+            color: var(--bg-white) !important;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-white {
+            background: transparent;
+            color: var(--bg-white) !important;
+            font-family: var(--font-primary);
+            font-weight: 600;
+            font-size: 0.75rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            border: 1px solid var(--bg-white);
+            padding: 0.72rem 1.5rem;
+            border-radius: 4px;
+            transition: var(--transition-smooth);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-outline-white:hover {
+            background-color: var(--bg-white);
+            color: var(--color-dark) !important;
+            transform: translateY(-2px);
+        }
+
+        /* Nav Divider and Navigation Bar */
+        .navigation-row {
+            background-color: var(--bg-white);
+            border-bottom: 1px solid var(--border-beige);
+        }
+
+        .nav-custom {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            list-style: none;
+            padding: 0.5rem 0;
+            margin: 0;
+            flex-wrap: wrap;
+        }
+
+        .nav-custom-item {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-custom-link {
+            font-family: var(--font-primary);
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            color: var(--color-dark);
+            text-decoration: none;
+            text-transform: uppercase;
+            padding: 0.5rem 1rem;
+            transition: var(--transition-smooth);
+            position: relative;
+        }
+
+        .nav-custom-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 1rem;
+            right: 1rem;
+            height: 1px;
+            background-color: var(--primary-gold);
+            transform: scaleX(0);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-custom-link:hover::after {
+            transform: scaleX(1);
+        }
+
+        .nav-custom-link:hover {
+            color: var(--primary-gold);
+        }
+
+        .nav-custom-divider {
+            color: var(--border-beige);
+            padding: 0 0.25rem;
+            font-weight: 300;
+            user-select: none;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.45)), url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1800&q=80');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 650px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--bg-white);
+            position: relative;
+        }
+
+        .hero-container {
+            max-width: 900px;
+            padding: 2rem;
+        }
+
+        .hero-title {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            font-size: calc(2rem + 2vw);
+            letter-spacing: 0.05em;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+        }
+
+        .hero-subtitle {
+            font-family: var(--font-body);
+            font-size: calc(0.95rem + 0.2vw);
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 2.5rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Value Ribbon Banner */
+        .value-ribbon {
+            background-color: var(--accent-beige);
+            padding: 0.85rem 0;
+            font-family: var(--font-primary);
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            color: var(--color-dark);
+            text-transform: uppercase;
+        }
+
+        .value-ribbon-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem 1rem;
+            margin: 0;
+        }
+
+        .value-ribbon-content span.star {
+            color: var(--primary-gold);
+            font-size: 0.85rem;
+        }
+
+        .value-ribbon-divider {
+            color: rgba(34, 34, 34, 0.25);
+            font-weight: 300;
+        }
+
+        /* Services Section */
+        .services-section {
+            background-color: var(--bg-cream);
+            padding: 5rem 0;
+        }
+
+        .section-header-container {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .section-title {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            font-size: 1.75rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--color-dark);
+            margin: 0;
+        }
+
+        .services-row {
+            display: flex;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            gap: 1.5rem;
+            padding-bottom: 1rem;
+        }
+
+        @media (min-width: 992px) {
+            .services-row {
+                flex-wrap: wrap;
+                justify-content: center;
+                overflow-x: visible;
+                padding-bottom: 0;
+            }
+        }
+
+        .service-card-col {
+            flex: 0 0 280px;
+        }
+
+        @media (min-width: 992px) {
+            .service-card-col {
+                flex: 0 0 calc(20% - 1.2rem);
+                max-width: calc(20% - 1.2rem);
+            }
+        }
+
+        .service-card {
+            background-color: var(--bg-white);
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            border: 1px solid rgba(182, 146, 88, 0.1);
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            height: 100%;
+            transition: var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(182, 146, 88, 0.12);
+            border-color: var(--primary-gold);
+        }
+
+        .service-icon-wrapper {
+            margin-bottom: 1.5rem;
+            color: var(--primary-gold);
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover .service-icon-wrapper {
+            transform: scale(1.1);
+        }
+
+        .service-card-title {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--color-dark);
+            line-height: 1.4;
+            margin: 0;
+        }
+
+        /* Portfolio Section */
+        .portfolio-section {
+            background-color: var(--bg-white);
+            padding: 5rem 0;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 576px) {
+            .portfolio-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 992px) {
+            .portfolio-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .portfolio-card {
+            border: none;
+            background: transparent;
+            transition: var(--transition-smooth);
+        }
+
+        .portfolio-img-wrapper {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            margin-bottom: 1.25rem;
+            aspect-ratio: 4 / 3;
+            background-color: #eee;
+        }
+
+        .portfolio-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .portfolio-card:hover .portfolio-img {
+            transform: scale(1.06);
+        }
+
+        .portfolio-card-title {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--color-dark);
+            margin-bottom: 0.5rem;
+            text-transform: capitalize;
+        }
+
+        .portfolio-card-desc {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            line-height: 1.5;
+            color: var(--color-muted);
+            margin: 0;
+        }
+
+        /* Testimonials and Contact Section */
+        .testimonials-contact-section {
+            background-color: var(--bg-light-cream);
+            padding: 5rem 0;
+            border-top: 1px solid var(--border-beige);
+        }
+
+        .testimonials-col {
+            padding-right: 2rem;
+        }
+
+        @media (max-width: 991.98px) {
+            .testimonials-col {
+                padding-right: 0;
+                margin-bottom: 4rem;
+            }
+        }
+
+        .testimonials-title {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            font-size: 1.25rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--color-dark);
+            margin-bottom: 2.5rem;
+        }
+
+        .testimonial-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.25rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .testimonial-avatar {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--border-beige);
+            flex-shrink: 0;
+        }
+
+        .testimonial-stars {
+            color: var(--primary-gold);
+            font-size: 0.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .testimonial-text {
+            font-family: var(--font-body);
+            font-size: 0.88rem;
+            line-height: 1.6;
+            color: var(--color-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        .testimonial-author {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--color-dark);
+            margin: 0;
+        }
+
+        /* Contact Details & Form */
+        .contact-col {
+            padding-left: 1.5rem;
+        }
+
+        @media (max-width: 991.98px) {
+            .contact-col {
+                padding-left: 0;
+            }
+        }
+
+        .contact-header-title {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            font-size: 1.25rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--color-dark);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-promo-title {
+            font-family: var(--font-primary);
+            font-weight: 800;
+            font-size: 1.85rem;
+            letter-spacing: 0.02em;
+            color: var(--color-dark);
+            margin-bottom: 1.5rem;
+            line-height: 1.3;
+        }
+
+        .contact-quick-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .contact-link-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            color: var(--color-dark);
+            font-family: var(--font-primary);
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: var(--transition-smooth);
+        }
+
+        .contact-link-item:hover {
+            color: var(--primary-gold);
+        }
+
+        .contact-link-item i {
+            color: var(--primary-gold);
+        }
+
+        /* Form Controls */
+        .contact-form .form-control {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-beige);
+            border-radius: 4px;
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            padding: 0.75rem 1rem;
+            color: var(--color-dark);
+            transition: var(--transition-smooth);
+        }
+
+        .contact-form .form-control:focus {
+            box-shadow: none;
+            border-color: var(--primary-gold);
+        }
+
+        .contact-form textarea.form-control {
+            resize: none;
+        }
+
+        /* Footer Section */
+        .main-footer {
+            background-color: var(--footer-dark);
+            color: var(--bg-white);
+            padding: 5rem 0 2rem 0;
+            font-family: var(--font-body);
+        }
+
+        .footer-logo-title {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            font-size: 1.75rem;
+            letter-spacing: 0.1em;
+            line-height: 1;
+            margin: 0 0 0.25rem 0;
+            text-transform: uppercase;
+        }
+
+        .footer-logo-subtitle {
+            font-family: var(--font-primary);
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+            color: var(--color-muted);
+            margin: 0 0 1rem 0;
+            text-transform: uppercase;
+        }
+
+        .footer-slogan {
+            font-family: var(--font-primary);
+            font-size: 0.65rem;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            color: var(--primary-gold);
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .footer-col-title {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            font-size: 0.8rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            color: var(--bg-white);
+        }
+
+        /* Certifications Badges */
+        .certs-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .cert-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-primary);
+            font-weight: 800;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 0.5rem 0.75rem;
+            font-size: 0.8rem;
+            letter-spacing: 0.05em;
+            color: rgba(255, 255, 255, 0.85);
+            border-radius: 4px;
+            transition: var(--transition-smooth);
+            background-color: rgba(255, 255, 255, 0.02);
+            user-select: none;
+        }
+
+        .cert-badge:hover {
+            border-color: var(--primary-gold);
+            color: var(--primary-gold);
+            background-color: rgba(182, 146, 88, 0.05);
+        }
+
+        .cert-badge-split {
+            display: inline-flex;
+            flex-direction: column;
+            line-height: 1;
+            font-size: 0.65rem;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 0.4rem 0.55rem;
+            border-radius: 4px;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.02);
+            font-weight: 800;
+            transition: var(--transition-smooth);
+        }
+
+        .cert-badge-split:hover {
+            border-color: var(--primary-gold);
+            color: var(--primary-gold);
+            background-color: rgba(182, 146, 88, 0.05);
+        }
+
+        .cert-badge-split div:first-child {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            padding-bottom: 0.15rem;
+            margin-bottom: 0.15rem;
+        }
+
+        /* Footer Links */
+        .footer-links-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links-list li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-link {
+            font-size: 0.88rem;
+            color: rgba(255, 255, 255, 0.65);
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .footer-link:hover {
+            color: var(--primary-gold);
+            padding-left: 4px;
+        }
+
+        /* Social Icons */
+        .footer-social-container {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: rgba(255, 255, 255, 0.75);
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .social-btn:hover {
+            border-color: var(--primary-gold);
+            color: var(--bg-white);
+            background-color: var(--primary-gold);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.4);
+            text-align: center;
+        }
+
+        /* Navbar Toggler for Mobile */
+        .navbar-toggler-custom {
+            border: none;
+            background: transparent;
+            padding: 0.25rem 0.5rem;
+            font-size: 1.25rem;
+            color: var(--color-dark);
+            display: none;
+            transition: var(--transition-smooth);
+        }
+
+        .navbar-toggler-custom:focus {
+            outline: none;
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-toggler-custom {
+                display: block;
+            }
+            .brand-header-actions {
+                display: none !important;
+            }
+            .center-branding {
+                text-align: left;
+            }
+            .navigation-row {
+                display: none;
+            }
+            .navigation-row.show-mobile {
+                display: block;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                z-index: 999;
+                box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            }
+            .nav-custom {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 1rem;
+            }
+            .nav-custom-item {
+                width: 100%;
+            }
+            .nav-custom-divider {
+                display: none;
+            }
+            .nav-custom-link {
+                width: 100%;
+                padding: 0.75rem 1rem;
+            }
+            .brand-header {
+                position: relative;
+                z-index: 1000;
+            }
+        }
+        
+        /* Modal and Toast styling */
+        .toast-container {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 1050;
+        }
+        .custom-toast {
+            background-color: var(--dark-charcoal);
+            color: var(--bg-white);
+            border-left: 4px solid var(--primary-gold);
+            border-radius: 4px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+            padding: 1rem 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            transform: translateY(100px);
+            opacity: 0;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .custom-toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section (Top Bar) -->
+    <header class="brand-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Logo Block -->
+                <div class="col-8 col-lg-4 d-flex align-items-center">
+                    <a href="#" class="logo-container">
+                        <!-- Custom Geometric Diamond SVG Logo -->
+                        <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="50" y="8" width="59.4" height="59.4" rx="2" transform="rotate(45 50 8)" stroke="#b69258" stroke-width="4"/>
+                            <line x1="50" y1="8" x2="50" y2="92" stroke="#b69258" stroke-width="2"/>
+                            <line x1="8" y1="50" x2="92" y2="50" stroke="#b69258" stroke-width="2"/>
+                            <circle cx="50" cy="50" r="10" stroke="#b69258" stroke-width="2" fill="white"/>
+                        </svg>
+                        <div>
+                            <h1 class="logo-title">ARHAUS</h1>
+                            <p class="logo-subtitle">Interior Design Consulting</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Center Banner / Tagline -->
+                <div class="col-lg-4 d-none d-lg-block center-branding">
+                    <h2>Interior Design Consulting</h2>
+                    <p>Elegant • Functional • Timeless</p>
+                </div>
+
+                <!-- Action Buttons & Mobile Menu Trigger -->
+                <div class="col-4 col-lg-4 d-flex justify-content-end align-items-center gap-3">
+                    <div class="brand-header-actions d-flex gap-2">
+                        <a href="#portfolio" class="btn-outline-dark">View Portfolio</a>
+                        <a href="#contact" class="btn-filled-gold">Book a Consultation</a>
+                    </div>
+                    <!-- Custom Mobile Menu Button -->
+                    <button class="navbar-toggler-custom" type="button" id="mobileMenuTrigger" aria-label="Toggle navigation">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sub-Navbar Navigation Menu -->
+    <nav class="navigation-row" id="navigationBar">
+        <div class="container">
+            <ul class="nav-custom">
+                <li class="nav-custom-item">
+                    <a class="nav-custom-link" href="#">Home</a>
+                </li>
+                <li class="nav-custom-divider">/</li>
+                <li class="nav-custom-item">
+                    <a class="nav-custom-link" href="#services">Services</a>
+                </li>
+                <li class="nav-custom-divider">/</li>
+                <li class="nav-custom-item">
+                    <a class="nav-custom-link" href="#portfolio">Portfolio</a>
+                </li>
+                <li class="nav-custom-divider">/</li>
+                <li class="nav-custom-item">
+                    <a class="nav-custom-link" href="#testimonials-contact">About Us</a>
+                </li>
+                <li class="nav-custom-divider">/</li>
+                <li class="nav-custom-item">
+                    <a class="nav-custom-link" href="#testimonials-contact">Blog</a>
+                </li>
+                <li class="nav-custom-divider">/</li>
+                <li class="nav-custom-item">
+                    <a class="nav-custom-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-container">
+            <h2 class="hero-title">Transforming Spaces<br>Into Experiences</h2>
+            <p class="hero-subtitle">Elegant, functional, and timeless design solutions tailored to your lifestyle and business needs.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn-filled-gold py-3 px-4">Book a Consultation</a>
+                <a href="#portfolio" class="btn-outline-white py-3 px-4">View Portfolio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Banner Ribbon -->
+    <section class="value-ribbon">
+        <div class="container">
+            <div class="value-ribbon-content">
+                <span><span class="star">★</span> Award-Winning Designs</span>
+                <span class="value-ribbon-divider">|</span>
+                <span>10+ Years Experience</span>
+                <span class="value-ribbon-divider">|</span>
+                <span>Residential & Commercial</span>
+                <span class="value-ribbon-divider">|</span>
+                <span>Fully Certified Professionals</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header-container">
+                <h3 class="section-title">Services</h3>
+            </div>
+            
+            <div class="services-row">
+                <!-- Service 1 -->
+                <div class="service-card-col">
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- House SVG Icon -->
+                            <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                            </svg>
+                        </div>
+                        <h4 class="service-card-title">Residential<br>Interior Design</h4>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card-col">
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Skyscrapers SVG Icon -->
+                            <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="10" width="8" height="12" rx="1"></rect>
+                                <rect x="14" y="2" width="8" height="20" rx="1"></rect>
+                                <path d="M6 14h2M6 18h2M18 6h2M18 10h2M18 14h2M18 18h2"></path>
+                            </svg>
+                        </div>
+                        <h4 class="service-card-title">Commercial<br>Space Planning</h4>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card-col">
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Hammer & Ruler SVG Icon -->
+                            <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m15 5 3 3M9 17l-5 5 1-4 11-11a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+                                <path d="m14 4 6 6M5 19l6-6"></path>
+                            </svg>
+                        </div>
+                        <h4 class="service-card-title">Renovation &<br>Remodeling</h4>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card-col">
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Armchair SVG Icon -->
+                            <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3m0 0a3 3 0 0 0-3 3v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a3 3 0 0 0-3-3M5 9h14M8 18v2M16 18v2"></path>
+                            </svg>
+                        </div>
+                        <h4 class="service-card-title">Furniture & Décor<br>Consulting</h4>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card-col">
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Palette SVG Icon -->
+                            <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 14.7255 3.09032 17.1962 4.85857 19C5.03457 19.176 5.14143 19.424 5.14143 19.682C5.14143 20.961 6.18043 22 7.45943 22C8.36843 22 9.17243 21.468 9.51643 20.682L10.318 18.882C10.68 18.068 11.492 17.544 12.384 17.544C13.276 17.544 14.088 18.068 14.45 18.882L15.252 20.682C15.596 21.468 16.4 22 17.309 22H12Z"></path>
+                                <circle cx="7.5" cy="10.5" r="1.5" fill="currentColor"></circle>
+                                <circle cx="11.5" cy="7.5" r="1.5" fill="currentColor"></circle>
+                                <circle cx="16.5" cy="9.5" r="1.5" fill="currentColor"></circle>
+                            </svg>
+                        </div>
+                        <h4 class="service-card-title">Color & Material<br>Selection</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio-section" id="portfolio">
+        <div class="container">
+            <div class="section-header-container">
+                <h3 class="section-title">Portfolio</h3>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80" alt="Modern loft living area" class="portfolio-img" loading="lazy">
+                    </div>
+                    <h4 class="portfolio-card-title">Modern loft</h4>
+                    <p class="portfolio-card-desc">High-quality interior curserates consectatur edipleuing lofts, morreis and commercial car mods.</p>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="Chic minimalist office space" class="portfolio-img" loading="lazy">
+                    </div>
+                    <h4 class="portfolio-card-title">Chic office</h4>
+                    <p class="portfolio-card-desc">High-quality interior cevserates consectatus tailored to your lifestyle and business needs.</p>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=800&q=80" alt="Coastal style living room looking out to sea" class="portfolio-img" loading="lazy">
+                    </div>
+                    <h4 class="portfolio-card-title">Coastal home</h4>
+                    <p class="portfolio-card-desc">High-quality interior cerserakes consectatur edipleoing alits, morreis and commercial car mods.</p>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80" alt="Luxury bespoke kitchen space" class="portfolio-img" loading="lazy">
+                    </div>
+                    <h4 class="portfolio-card-title">Bespoke kitchen</h4>
+                    <p class="portfolio-card-desc">High-quality interior curserates consectator tailored to your lifestyle and business needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials & Contact Section -->
+    <section class="testimonials-contact-section" id="testimonials-contact">
+        <div class="container">
+            <div class="row">
+                <!-- Testimonials Column -->
+                <div class="col-lg-6 testimonials-col">
+                    <h3 class="testimonials-title">Testimonials</h3>
+                    
+                    <!-- Review 1 -->
+                    <div class="testimonial-item">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&h=150&q=80" alt="Namex Doria Headshot" class="testimonial-avatar">
+                        <div>
+                            <div class="testimonial-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed do eiusmod tempor incididunt ut labore et magra magne alique. Ut enim ad minim, quis nostrud ez commodo consequat.</p>
+                            <h5 class="testimonial-author">Namex Doria</h5>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="testimonial-item">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80" alt="Nathen Hanes Headshot" class="testimonial-avatar">
+                        <div>
+                            <div class="testimonial-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magne aliqua. Ut svit aliqunam ee commodo-aipupat.</p>
+                            <h5 class="testimonial-author">Nathen Hanes</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Column -->
+                <div class="col-lg-6 contact-col" id="contact">
+                    <h3 class="contact-header-title">Contact</h3>
+                    <h2 class="contact-promo-title">LET'S DESIGN YOUR<br>DREAM SPACE</h2>
+                    
+                    <div class="contact-quick-links">
+                        <a href="tel:8355257700" class="contact-link-item">
+                            <i class="fa-solid fa-phone"></i> (835) 525-7700
+                        </a>
+                        <a href="mailto:email@arhaus.com" class="contact-link-item">
+                            <i class="fa-solid fa-envelope"></i> email@arhaus.com
+                        </a>
+                    </div>
+
+                    <form class="contact-form" id="consultationForm">
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" id="contactName" placeholder="Name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" id="contactEmail" placeholder="Email" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" id="contactMessage" rows="4" placeholder="Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-filled-gold w-100 py-3">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row g-4 justify-content-between">
+                <!-- Branding Column -->
+                <div class="col-md-4">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="50" y="8" width="59.4" height="59.4" rx="2" transform="rotate(45 50 8)" stroke="#b69258" stroke-width="4"/>
+                            <line x1="50" y1="8" x2="50" y2="92" stroke="#b69258" stroke-width="2"/>
+                            <line x1="8" y1="50" x2="92" y2="50" stroke="#b69258" stroke-width="2"/>
+                            <circle cx="50" cy="50" r="10" stroke="#b69258" stroke-width="2" fill="white"/>
+                        </svg>
+                        <div>
+                            <h4 class="footer-logo-title">ARHAUS</h4>
+                            <p class="footer-logo-subtitle">Interior Design Consulting</p>
+                        </div>
+                    </div>
+                    <p class="footer-slogan">Elegant • Functional • Timeless</p>
+                </div>
+
+                <!-- Certifications Column -->
+                <div class="col-md-3">
+                    <h5 class="footer-col-title">Certifications</h5>
+                    <div class="certs-container">
+                        <div class="cert-badge">ASID</div>
+                        <div class="cert-badge-split">
+                            <div>AS</div>
+                            <div>ID</div>
+                        </div>
+                        <div class="cert-badge">IIDA</div>
+                    </div>
+                </div>
+
+                <!-- Quick Links Column -->
+                <div class="col-6 col-md-2">
+                    <h5 class="footer-col-title">Quick Links</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="#" class="footer-link">Home</a></li>
+                        <li><a href="#services" class="footer-link">Services</a></li>
+                        <li><a href="#testimonials-contact" class="footer-link">About Us</a></li>
+                        <li><a href="#testimonials-contact" class="footer-link">Blog</a></li>
+                        <li><a href="#contact" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Media Column -->
+                <div class="col-6 col-md-2">
+                    <h5 class="footer-col-title">Social Media</h5>
+                    <div class="footer-social-container">
+                        <a href="#" class="social-btn" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="Pinterest">
+                            <i class="fa-brands fa-pinterest-p"></i>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="mb-0">&copy; 2026 ARHAUS Interior Design Consulting. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Feedback Elements -->
+    <div class="toast-container">
+        <div class="custom-toast" id="successToast">
+            <i class="fa-solid fa-circle-check text-gold" style="color: var(--primary-gold); font-size: 1.25rem;"></i>
+            <div>
+                <strong class="d-block" style="font-family: var(--font-primary); font-size: 0.85rem; font-weight: 700; margin-bottom: 0.15rem;">Thank You!</strong>
+                <span style="font-size: 0.8rem; opacity: 0.85;">Your consultation request has been received. We will contact you shortly.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5.3.3 Bundle JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom Logic for Responsive Navigation and Form Submissions -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile navigation toggle logic
+            const menuTrigger = document.getElementById('mobileMenuTrigger');
+            const navBar = document.getElementById('navigationBar');
+            
+            menuTrigger.addEventListener('click', function(e) {
+                e.stopPropagation();
+                navBar.classList.toggle('show-mobile');
+                const isShown = navBar.classList.contains('show-mobile');
+                menuTrigger.innerHTML = isShown ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+            });
+
+            // Close navigation on clicking link (mobile layout)
+            const navLinks = document.querySelectorAll('.nav-custom-link');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (navBar.classList.contains('show-mobile')) {
+                        navBar.classList.remove('show-mobile');
+                        menuTrigger.innerHTML = '<i class="fa-solid fa-bars"></i>';
+                    }
+                });
+            });
+
+            // Close navigation on clicking outside
+            document.addEventListener('click', function(e) {
+                if (!navBar.contains(e.target) && !menuTrigger.contains(e.target)) {
+                    if (navBar.classList.contains('show-mobile')) {
+                        navBar.classList.remove('show-mobile');
+                        menuTrigger.innerHTML = '<i class="fa-solid fa-bars"></i>';
+                    }
+                }
+            });
+
+            // Form submission logic with Toast notification
+            const consultForm = document.getElementById('consultationForm');
+            const toast = document.getElementById('successToast');
+
+            consultForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Animate toast entry
+                toast.classList.add('show');
+                
+                // Clear fields
+                document.getElementById('contactName').value = '';
+                document.getElementById('contactEmail').value = '';
+                document.getElementById('contactMessage').value = '';
+
+                // Autohide toast after 5 seconds
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 5000);
+            });
+        });
+    </script>
+</body>
+
+</html>
